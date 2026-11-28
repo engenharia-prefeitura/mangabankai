@@ -95470,7 +95470,7 @@ let MANGA_DATA = [
     ],
     "description": "The Hero Returns The strongest hero of humanity, Kim Sung Bin. He threw everything on the line and fought but… He still couldn’t prevent the destruction of the world. But his legend has just begun as he returns 20 years into the past.",
     "descriptionPt": "",
-    "chaptersCount": 173,
+    "chaptersCount": 180,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -108122,7 +108122,7 @@ let MANGA_DATA = [
     ],
     "description": "To Each His Own (Uncensored) WARNING: This comic contains depictions of fatphobia and content that may be triggering to those struggling with body image. Reader discretion is advised. Sangnam lives by one unshakable dating philosophy: “before you commit to it, you must hit it.” If the chemistry isn’t right, he won’t even consider a relationship. The problem is, finding someone who actually meets his standards is harder than it sounds. That’s when he notices Daol, a potential hottie with a not-so-sexy body. Sangnam casually suggests that he might consider dating Daol if he can “fix” him to suit",
     "descriptionPt": "",
-    "chaptersCount": 29,
+    "chaptersCount": 30,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -235612,7 +235612,7 @@ let MANGA_DATA = [
     ],
     "description": "MIX-UP (Uncensored) Jehyun, a beta researcher studying Alpha-Omega gene replication, is given a secret mission: lie low for a while and act as guardian for AP1, a dominant Alpha test subject. Moved by the experiment’s innocent eyes, he grows attached to the young subject and names him “Ian.” But the very next day, Jae-hyun wakes up to find a towering man waiting for him…a man who turns out to be none other than Ian himself, now suddenly fully grown and overwhelming in stature. In this twisted tale of genetic experiments and forbidden bonds, who’s really taming whom?",
     "descriptionPt": "",
-    "chaptersCount": 28,
+    "chaptersCount": 29,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -264508,7 +264508,7 @@ let MANGA_DATA = [
     ],
     "description": "“Because we’re family now.”",
     "descriptionEn": "“Because we’re family now.”",
-    "chaptersCount": 35,
+    "chaptersCount": 36,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -283871,6 +283871,30 @@ let MANGA_DATA = [
     "hasPt": false,
     "hasEn": true,
     "source": "mangadistrict"
+  },
+  {
+    "id": "tankouhentai-kaichou-to-fukukaichou-no-fujun-na-otsukiai",
+    "slug": "kaichou-to-fukukaichou-no-fujun-na-otsukiai",
+    "title": "Kaichou to Fukukaichou no Fujun na Otsukiai",
+    "altTitle": "",
+    "cover": "https://tankouhentai.com/wp-content/uploads/2026/11/Kaichou-to-Fukukaichou-no-Fujun-na-Otsukiai-hentai-193x278.jpg",
+    "banner": "https://tankouhentai.com/wp-content/uploads/2026/11/Kaichou-to-Fukukaichou-no-Fujun-na-Otsukiai-hentai-193x278.jpg",
+    "author": "Desconhecido",
+    "artist": "Desconhecido",
+    "status": "completed",
+    "year": 2026,
+    "rating": 0,
+    "genres": [
+      "Lésbicas-Yuri",
+      "Hentai"
+    ],
+    "description": "",
+    "descriptionPt": "",
+    "chaptersCount": 3,
+    "lang": "pt",
+    "hasPt": true,
+    "hasEn": false,
+    "source": "tankouhentai"
   }
 ];
 

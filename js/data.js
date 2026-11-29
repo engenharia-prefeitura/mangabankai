@@ -98615,7 +98615,7 @@ let MANGA_DATA = [
     ],
     "description": "Invisible Partner (Uncensored) “Baek Jihwan is used to being alone. Gay, kinky, and unapologetically himself, he never fit anywhere easily. When Seo Jaerim enters his life, Jihwan thinks he’s finally found the perfect partner. Until the truth comes out: Jaerim is straight, has a girlfriend, and wants Jihwan’s help learning BDSM for her sake. Jihwan rejects him immediately, but Jaerim keeps coming back. Unseen by everyone else, Jaerim becomes the one presence Jihwan can’t ignore… his invisible partner.”",
     "descriptionPt": "",
-    "chaptersCount": 39,
+    "chaptersCount": 54,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -120901,7 +120901,7 @@ let MANGA_DATA = [
       "Sexual Abuse",
       "Sexual Content",
       "Shounen",
-      "Time Travel"
+      "Violence"
     ],
     "description": "Time Stop Brave (NIPS) Just when Kuzuno Sekai hits rock bottom in his life, he’s transported to a video-game-like fantasy world and given the ability to stop time with a game controller! Lifting skirts, stealing cash, escaping prison–sounds like a pretty good deal, except for the catch. His ability to stop time allows him to stretch a moment into months, but in the world’s regular flow of time–where everyone else functions–he only has three days to accomplish some goal that isn’t specified. If he doesn’t reach that goal before the world’s three-day timer hits zero, he has no idea what fate awa",
     "descriptionPt": "",

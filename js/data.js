@@ -92946,7 +92946,7 @@ let MANGA_DATA = [
     ],
     "description": "Human Trash (Official) “The world has ended now, so how about I try keeping human pets?” I don’t know why, but the world has come to an end. People don’t hesitate to murder their friends and family, as survival and desire are the only values that rule over them. All the survivors of this new world were given a single skill of their choice. Samuel, suffering from insomnia, chose the skill “sleep.” Using his skill, he begins to hunt women and rape them after he puts them to sleep!",
     "descriptionPt": "",
-    "chaptersCount": 64,
+    "chaptersCount": 72,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -93488,7 +93488,7 @@ let MANGA_DATA = [
     ],
     "description": "Bullied by Girls (Official) Only Fence’, a platform filled with sexual content. You know what? You can make tons of money on this site with porn. So come over here, dork! Take your pants off.",
     "descriptionPt": "",
-    "chaptersCount": 57,
+    "chaptersCount": 61,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -144398,7 +144398,7 @@ let MANGA_DATA = [
     "cover": "https://cdn.mangadistrict.com/thumbnail/between-us-swanee.webp",
     "banner": "https://cdn.mangadistrict.com/thumbnail/between-us-swanee.webp",
     "author": "Swanee",
-    "artist": "Lee Dong Heon",
+    "artist": "Soso",
     "status": "ongoing",
     "year": 2020,
     "rating": 0,
@@ -234390,7 +234390,7 @@ let MANGA_DATA = [
     ],
     "description": "The Novel’s Extra (2022) Waking up, Kim Hajin finds himself in a familiar world but an unfamiliar body. A world he created himself and a story he wrote, yet never finished.He had become his novel’s extra, a filler character with no importance to the story. The only clue to escaping is to stay close to the main storyline. However, he soon finds out the world isn’t exactly identical to his creation.",
     "descriptionPt": "",
-    "chaptersCount": 182,
+    "chaptersCount": 184,
     "lang": "en",
     "hasPt": false,
     "hasEn": true,
@@ -284087,6 +284087,30 @@ let MANGA_DATA = [
     "hasPt": false,
     "hasEn": true,
     "source": "mangadistrict"
+  },
+  {
+    "id": "tankouhentai-omae-ga-futta-incha-onna-ima-ja-followers-hyakuman-nin-goe-no-bakunyuu-gravure-idol-dazo-w",
+    "slug": "omae-ga-futta-incha-onna-ima-ja-followers-hyakuman-nin-goe-no-bakunyuu-gravure-idol-dazo-w",
+    "title": "\"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu Gravure Idol dazo? w\"",
+    "altTitle": "",
+    "cover": "https://tankouhentai.com/wp-content/uploads/2026/11/omae-ga-futta-incha-onna-hentai-193x278.jpg",
+    "banner": "https://tankouhentai.com/wp-content/uploads/2026/11/omae-ga-futta-incha-onna-hentai-193x278.jpg",
+    "author": "Desconhecido",
+    "artist": "Desconhecido",
+    "status": "completed",
+    "year": 2026,
+    "rating": 0,
+    "genres": [
+      "Traição",
+      "Hentai"
+    ],
+    "description": "",
+    "descriptionPt": "",
+    "chaptersCount": 3,
+    "lang": "pt",
+    "hasPt": true,
+    "hasEn": false,
+    "source": "tankouhentai"
   }
 ];
 
